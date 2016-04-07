@@ -1,2 +1,2 @@
 Welcome to the ChestLock wiki!
-![](https://drive.google.com/open?id=0B9EFuluan--kVV94WUlHbzRtbkU)
+![](http://icons.iconarchive.com/icons/mohsenfakharian/christmas/512/treasure-chest-icon.png)
