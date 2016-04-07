@@ -3,3 +3,6 @@
 
 ##Permissions Down Below!
 
+chestlock - Allows using basic ChestLock commands
+
+chestlock.op - Allows using the op ChestLock commands
